@@ -86,6 +86,4 @@ MATLAB scripts (Control System Toolbox required for transfer-function analysis):
 
 The MATLAB scripts were reconstructed from the project report; the numerical steady-state metrics were independently cross-checked against the raw logs. The ideal simulation excludes PWM saturation, friction nonlinearities and reversal interlocks.
 
-## Author
 
-Academic group project: Elif Nur Gül, Yusuf Balta, Eyühan Doğru and Enes Taş (Electrical and Electronics Engineering). This repository contains the project analysis and subsequent bidirectional control and GUI extension.
